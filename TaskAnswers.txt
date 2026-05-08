@@ -1,0 +1,110 @@
+Task 1)
+
+A, C, B, E, G, F, D
+
+DFS(A)
+ visit A
+ go to C
+
+DFS(C)
+ visit C
+ A already visited
+ go to B
+
+DFS(B)
+ visit B
+ A already visited
+ C already visited
+ go to E
+
+DFS(E)
+ visit E
+ go to G
+
+DFS(G)
+ visit G
+ go to F
+
+DFS(F)
+ visit F
+ G already visited
+ E already visited
+ return to G
+
+B already visited
+return to E
+
+F already visited
+B already visited
+return to B
+
+go to G already visited
+return to C
+
+go to D
+
+DFS(D)
+ visit D
+ C already visited
+ A already visited
+ return
+
+
+
+ Task 2)
+
+ A, C, B, D, E, G, F
+
+
+ Start at A
+ Queue: [A]
+
+ Visit A
+ Add C, B, D
+ Queue: [C, B, D]
+
+ Visit C
+ A, B, D already discovered
+ Queue: [B, D]
+
+ Visit B
+ Add E, G
+ Queue: [D, E, G]
+
+ Visit D
+ C, A already discovered
+ Queue: [E, G]
+
+ Visit E
+ G already discovered
+ Add F
+ B already discovered
+ Queue: [G, F]
+
+ Visit G
+ F already discovered
+ B already discovered
+ Queue: [F]
+
+ Visit F
+ G, E already discovered
+ Queue: []
+
+
+Task 4)
+
+Edinburgh - Glasgow: 70
+Edinburgh - Stirling: 50
+Edinburgh - Perth: 100
+Glasgow - Stirling: 50
+Stirling - Perth: 40
+Perth - Dundee: 60
+
+
+
+Edinburgh -> Perth -> Dundee = 100 + 60 = 160
+Edinburgh -> Stirling -> Perth -> Dundee = 50 + 40 + 60 = 150
+Edinburgh -> Glasgow -> Stirling -> Perth -> Dundee = 70 + 50 + 40 + 60 = 220
+
+
+our shortest path is the second option, so the distance is 150
